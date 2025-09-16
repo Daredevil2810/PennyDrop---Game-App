@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">pennyDrop</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="pick_players_fragment">Pick Players fragment</string>
+    <string name="game_fragment">Game Fragment</string>
+    <string name="game">Game</string>
+    <string name="fragment_pick_players">fragment_pick_players</string>
+    <string name="fragment_game">fragment_game</string>
+    <string name="play_button">play button</string>
+    <string name="player_name">Player name</string>
+    <string name="roll">Roll</string>
+    <string name="or">OR</string>
+    <string name="pass">Pass</string>
+    <string name="coin_icon">Coin icon</string>
+    <string name="na">N/A</string>
+    <string name="coin_s_left">coin(s) left</string>
+</resources>
